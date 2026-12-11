@@ -13,9 +13,8 @@
   <meta property="og:url" content="https://service.jimvolt.com/">
   <meta property="og:image" content="https://service.jimvolt.com/favicon-512.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
-  <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.svg">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,10 +51,10 @@
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#home" aria-label="Jimvolt Engineering home"><img class="brand-logo" src="/logo.png" alt="Jimvolt Engineering"></a>
+  <a class="brand" href="#home" aria-label="Jimvolt Engineering home"><img class="brand-logo" src="/logo.svg" alt="Jimvolt Engineering"></a>
   <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   <nav class="links" id="links" aria-label="Main navigation">
-    <a href="/index.html">Home</a><a href="/index.html#about">About</a><a href="/index.html#services">Services</a><a href="/index.html#calculator">Solar Calculator</a><a href="/index.html#projects">Projects</a><a href="/blog">Blog</a><a href="/index.html#contact">Contact</a>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#calculator">Solar Calculator</a><a href="#projects">Projects</a><a href="#insights">Insights</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn" href="#contact">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
 </div></header>
@@ -112,12 +111,12 @@
 <section class="section market"><div class="wrap marketbox"><div><div class="tag">More than engineering</div><h2>Discover Jimvolt Marketplace</h2><p>Jimvolt Marketplace connects buyers with renewable-energy suppliers, vendors and professional installers across Nigeria.</p><p>Find solar panels, inverters, batteries, generators, solar streetlights, water pumps and installation or maintenance services.</p><a class="btn" href="https://jimvolt.com" target="_blank" rel="noopener">Explore Jimvolt Marketplace <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="tiles"><div class="tile"><i class="fa-solid fa-solar-panel"></i>Panels & Streetlights</div><div class="tile"><i class="fa-solid fa-car-battery"></i>Inverters & Batteries</div><div class="tile"><i class="fa-solid fa-store"></i>Suppliers & Vendors</div><div class="tile"><i class="fa-solid fa-helmet-safety"></i>Installers & Services</div></div></div></section>
 
 <section class="section" id="insights"><div class="wrap"><div class="head"><div class="tag">Solar insights</div><h2>Practical renewable-energy resources</h2><p>Educational articles and company updates will be published through the Jimvolt blog.</p></div><div class="blog-grid">
-  <article class="post"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Solar panels in sunlight" loading="lazy"><div><small>Solar Buying Guides</small><h3>Plan a solar system before purchase</h3><p>Learn how loads, backup duration and site conditions affect equipment choices.</p><a href="/blog" class="btn btn-outline" style="margin-top:12px">Visit the blog</a></div></article>
-  <article class="post"><img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Solar farm under blue sky" loading="lazy"><div><small>Energy Efficiency</small><h3>Reduce household energy waste</h3><p>Use efficient appliances and informed load management to improve your system.</p><a href="/blog" class="btn btn-outline" style="margin-top:12px">Visit the blog</a></div></article>
-  <article class="post"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Power and energy infrastructure" loading="lazy"><div><small>Maintenance</small><h3>Keep solar equipment operating safely</h3><p>Understand visual checks, cleaning and when to arrange professional servicing.</p><a href="/blog" class="btn btn-outline" style="margin-top:12px">Visit the blog</a></div></article>
+  <article class="post"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Solar panels in sunlight" loading="lazy"><div><small>Solar Buying Guides</small><h3>Plan a solar system before purchase</h3><p>Learn how loads, backup duration and site conditions affect equipment choices.</p><a href="#calculator" class="btn btn-outline" style="margin-top:12px">Use the calculator</a></div></article>
+  <article class="post"><img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Solar farm under blue sky" loading="lazy"><div><small>Energy Efficiency</small><h3>Reduce household energy waste</h3><p>Use efficient appliances and informed load management to improve your system.</p><a href="#faq" class="btn btn-outline" style="margin-top:12px">Read solar FAQs</a></div></article>
+  <article class="post"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Power and energy infrastructure" loading="lazy"><div><small>Maintenance</small><h3>Keep solar equipment operating safely</h3><p>Understand visual checks, cleaning and when to arrange professional servicing.</p><a href="#contact" class="btn btn-outline" style="margin-top:12px">Request servicing</a></div></article>
 </div></div></section>
 
-<section class="section"><div class="wrap"><div class="head"><div class="tag">Frequently asked questions</div><h2>Solar questions, clearly answered</h2></div><div class="faq-grid">
+<section class="section" id="faq"><div class="wrap"><div class="head"><div class="tag">Frequently asked questions</div><h2>Solar questions, clearly answered</h2></div><div class="faq-grid">
   <details><summary>How much solar power does my property need?</summary><p>Your requirement depends on appliance wattage, daily operating hours, backup duration and whether loads can be separated into essential and optional groups. Use the calculator for an estimate, then request a site assessment for final sizing.</p></details>
   <details><summary>Will solar keep every appliance running?</summary><p>Not automatically. Air conditioners, pumps and other high-surge appliances require careful inverter and battery sizing. A professional assessment confirms the appropriate configuration.</p></details>
   <details><summary>How many years do batteries last?</summary><p>Battery life depends on chemistry, operating temperature, depth of discharge, charging quality and usage patterns. Lithium and lead-acid batteries have different service characteristics.</p></details>
@@ -129,7 +128,7 @@
   <form class="form" id="quote"><div class="formgrid"><div><label for="name">Name</label><input id="name" required autocomplete="name" placeholder="Your name"></div><div><label for="phone">Phone</label><input id="phone" required type="tel" autocomplete="tel" placeholder="+234..."></div><div><label for="email">Email</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com"></div><div><label for="service">Service</label><select id="service" required><option value="">Choose service</option><option>Solar installation</option><option>Solar system design</option><option>Inverter and battery system</option><option>Maintenance and repairs</option><option>Energy consultation</option><option>Commercial solar</option><option>Residential solar</option><option>Solar water pumping</option></select></div></div><label for="location-name">Location</label><input id="location-name" placeholder="City / State"><label for="message">Project details</label><textarea id="message" required placeholder="Tell us about your energy needs"></textarea><button class="btn btn-full" type="submit">Send enquiry by email <i class="fa-solid fa-paper-plane"></i></button></form>
 </div></div></section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#home" aria-label="Jimvolt Engineering home"><img class="brand-logo" src="/logo.png" alt="Jimvolt Engineering"></a><p>Reliable solar, inverter and renewable-energy solutions for Nigerian homes and businesses.</p><div class="foot"><span>© <span id="year"></span> Jimvolt Engineering Company</span><a href="mailto:support@jimvolt.com">support@jimvolt.com</a></div></div></footer>
+<footer><div class="wrap"><a class="brand" href="#home" aria-label="Jimvolt Engineering home"><img class="brand-logo" src="/logo.svg" alt="Jimvolt Engineering"></a><p>Reliable solar, inverter and renewable-energy solutions for Nigerian homes and businesses.</p><div class="foot"><span>© <span id="year"></span> Jimvolt Engineering Company</span><a href="mailto:support@jimvolt.com">support@jimvolt.com</a></div></div></footer>
 <script>
 const menu=document.getElementById('menu'),links=document.getElementById('links');
 menu.onclick=()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.innerHTML=open?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>'};

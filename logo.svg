@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="64" viewBox="0 0 142 64" role="img" aria-labelledby="title">
+  <title id="title">Jimvolt Engineering</title>
+  <g fill="none" stroke="#1264d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M10 14h18l-3 12H7z"/>
+    <path d="M7 26h18l-3 12H4z"/>
+  </g>
+  <g fill="#1264d8">
+    <rect x="13" y="38" width="5" height="12" rx="2"/>
+    <text x="37" y="31" fill="#082c59" font-family="Manrope, Arial, sans-serif" font-size="24" font-weight="800">Jimvolt</text>
+  </g>
+  <text x="38" y="48" fill="#64748b" font-family="DM Sans, Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">ENGINEERING</text>
+</svg>
